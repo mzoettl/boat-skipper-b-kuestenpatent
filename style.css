@@ -265,3 +265,6 @@ button,.chapter-btn,.naut-test button{border-radius:999px}
 .question-list a, .questions-back { color: var(--accent); }
 .questions-back { display: inline-block; margin: 24px 0; }
 .question-entry:focus-visible, .script-questions :is(a, summary):focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.source-credit { margin: 24px 0 0; color: var(--muted); font-size: 14px; }
+.source-credit a { color: inherit; }

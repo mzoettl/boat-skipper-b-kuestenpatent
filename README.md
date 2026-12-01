@@ -22,4 +22,4 @@ Wähle ein Kapitel oder starte eine gemischte Runde. Decke die Antwort auf und m
 
 ## Quellen
 
-Die Karten enthalten eigene Übungsfragen. In der Kapitelwahl unter **Quellen** findest du die verwendeten Lernunterlagen, die Kollisionsverhütungsregeln und die kroatischen Fahrvorschriften. Auskünfte zur Prüfung erteilt die [kroatische Schifffahrtsverwaltung](https://mmpi.gov.hr/kontakti/uprava-sigurnosti-plovidbe-24327/24327).
+Die Lernkarten beruhen auf dem Skript „Boat Skipper B“ (V26) von [AC Nautik](https://www.kuestenpatent-kroatien.at/) und enthalten eigene Übungsfragen. In der Kapitelwahl unter **Quellen** findest du die verwendeten Lernunterlagen, die Kollisionsverhütungsregeln und die kroatischen Fahrvorschriften. Auskünfte zur Prüfung erteilt die [kroatische Schifffahrtsverwaltung](https://mmpi.gov.hr/kontakti/uprava-sigurnosti-plovidbe-24327/24327).
