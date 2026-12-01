@@ -112,10 +112,11 @@ function listChapters(){
  }
  by('homeEmpty').hidden=grid.childElementCount>0;
 }
+const homeCaption = by('heroCaption').textContent;
 function showHome(){
  displayReader(false);listChapters();
  const ongoing=pos<ids.length;
- by('heroCaption').textContent=ongoing?(selectedTopic||group)+' · Karte '+(pos+1)+' von '+ids.length:'Lernkarten zu Navigation, Seemannschaft und Küstenfahrt. Mit Revierfragen zu Kroatien.';
+ by('heroCaption').textContent=ongoing?(selectedTopic||group)+' · Karte '+(pos+1)+' von '+ids.length:homeCaption;
  by('homeStart').textContent=ongoing?'Runde fortsetzen':'Gemischte Runde';
  by('homeStart').onclick=()=>ongoing?openReader():start(groups[0]);
  by('homeWeak').hidden=!weak.size;by('homeWeak').textContent='Noch üben ('+weak.size+')';

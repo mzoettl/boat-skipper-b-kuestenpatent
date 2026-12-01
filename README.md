@@ -1,4 +1,6 @@
-# Skipperkartei
+# Skipperwissen – Lernkarten für die Küstenfahrt
+
+356 Lernkarten in 16 Kapiteln für die Küstenfahrt und das kroatische Küstenpatent (Boat Skipper B). Übe Navigation, Lichterführung, Ausweichregeln und Seefunk.
 
 [Im Browser lernen](https://mzoettl.github.io/skipperkartei/)
 
