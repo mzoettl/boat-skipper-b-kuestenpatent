@@ -2,7 +2,7 @@
 
 Welches Fahrzeug zeigt nachts Rot über Weiß? Wie liest du eine Position aus der Seekarte ab? Mit 356 deutschsprachigen Lernkarten in 16 Kapiteln kannst du dich auf die Prüfung zum **Boat Skipper B in Kroatien** vorbereiten.
 
-**[Lernkarten auf Cloudflare Pages öffnen](https://nautik-lernkarten.pages.dev/)**
+**[Lernkarten auf Cloudflare Pages öffnen](https://nautik-lernkarten-9n7.pages.dev/)**
 
 ## Was du üben kannst
 
